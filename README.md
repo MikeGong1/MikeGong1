@@ -1,6 +1,6 @@
-# Hi there, I'm Hanwen Gong (龚瀚文), Mike 👋
+# Hi there, I'm Mike Gong👋
 
-**Quantitative Biology · Medical Genetics · Neuropsychiatric Genomics**
+**Quantitative Biology · Medical Genetics · Neuropsychiatry**
 
 [Homepage](https://mikegong.codes/) · [Google Scholar](https://scholar.google.com/citations?user=mOcgOIYAAAAJ&hl=en)
 

@@ -2,7 +2,7 @@
 
 **Quantitative Biology · Medical Genetics · Neuropsychiatry**
 
-[Homepage](https://mikegong.codes/) · [Google Scholar](https://scholar.google.com/citations?user=mOcgOIYAAAAJ&hl=en)
+[Google Scholar](https://scholar.google.com/citations?user=mOcgOIYAAAAJ&hl=en)
 
 ## 🧬 About Me
 
@@ -79,5 +79,3 @@ Doctoral thesis project · Key Project, Hunan Provincial Graduate Research Innov
 
 - **Email:** mikegong[at]csu.edu.cn
 - **Location:** Changsha, Hunan, China
-- **Website:** [mikegong.codes](https://mikegong.codes/)
-- **Google Scholar:** [Hanwen Gong](https://scholar.google.com/citations?user=mOcgOIYAAAAJ&hl=en)
